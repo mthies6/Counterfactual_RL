@@ -1,4 +1,8 @@
 # -*- coding: utf-8 -*-
+"""GridWorld construction code
+ - taken from CCM staff
+"""
+
 # The typical imports
 import numpy as np
 import pandas as pd
